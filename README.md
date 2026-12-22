@@ -56,13 +56,14 @@ Vende con el teclado o el lector de código de barras, cobra en efectivo, transf
 | 🔎 **Facturas con filtros** | Busca por número, cliente, cajero, fecha o producto, y exporta a Excel |
 | 🚚 **Remisiones** | Entregas sin valor comercial, con cliente o sin él |
 | 📦 **Compras y entradas** | Registra lo que llega del proveedor y el stock sube solo |
-| 📊 **Inventario** | Stock en tiempo real con entradas, compras, ventas y remisiones de cada producto |
-| 📝 **Cotizaciones** | Arma una cotización y conviértela en venta cuando el cliente acepte |
+| 📊 **Inventario** | Stock en tiempo real con entradas, compras, ventas y remisiones de cada producto, kardex y conteo físico |
+| 📝 **Cotizaciones** | Arma una cotización en PDF con su propio número (CP-000012) y conviértela en venta cuando el cliente acepte |
+| 💰 **Cuentas claras** | Gastos de caja, abonos de clientes a crédito, pagos a proveedores, devoluciones parciales, utilidad e IVA |
 | 👥 **Permisos por cajero** | Cada acción delicada (anular, descuentos, crédito) pide permiso o la clave de un administrador |
 | 🕵️ **Bitácora** | Queda registro de quién anuló, editó o autorizó cada cosa |
 | 📈 **Panel del administrador** | Ventas del día, últimos 7 días, más vendidos, cajas abiertas y productos por agotarse |
 | 🎨 **Tu marca** | Nombre, logo, colores y mensajes del ticket configurables |
-| 🔗 **Tienda en línea** | Se conecta con [Marketplace](https://github.com/pulposky/Marketplace-demo): los pedidos web llegan al POS y el inventario es uno solo |
+| 🔗 **Tienda en línea** | Se conecta con [Marketplace](https://github.com/pulposky/Marketplace-demo): los pedidos web llegan al POS y el inventario es uno solo, con la base en tu computador o en la nube |
 
 ---
 
@@ -76,7 +77,7 @@ Python + Flet (aplicación de escritorio) · MySQL · instalador para Windows.
 
 El código se entrega con licencia comercial: instalación, personalización con la marca de tu negocio y soporte se acuerdan por separado.
 
-¿Te interesa? Escríbeme por [GitHub](https://github.com/pulposky) para una demo en vivo.
+¿Te interesa? Mira mi [portafolio](https://portafoliosalejandro.github.io/) y escríbeme para una demo en vivo.
 
 ---
 
